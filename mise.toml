@@ -18,8 +18,10 @@ run = "hk check --all"
 [tasks.release]
 description = "force-tag and push a version release"
 alias = "rel"
-run = '''
-ver="$(cat ./version)"
+shell = "pwsh -c"
+run_windows = '''
+$ver="$(cat ./src/version)"
+write-host -f c "release version: $ver"
 git add -A
 git commit -am "Automated release of: v$ver"
 git push
