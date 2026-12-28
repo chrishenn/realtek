@@ -21,7 +21,7 @@ alias = "rel"
 shell = "pwsh -c"
 run_windows = '''
 $ver="$(cat ./src/version)"
-write-host -f c "release version: $ver"
+write-host -f c "release version: $ver`n"
 git add -A
 git commit -am "Automated release of: v$ver"
 git push
