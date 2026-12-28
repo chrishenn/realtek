@@ -26,9 +26,3 @@ git push
 git tag -a "v$ver" -m "Automated release of: v$ver" -f
 git push --tags -f
 '''
-
-[tasks.sync]
-alias = 's'
-description = "git: sync local changes to remote"
-usage = 'arg "<msg>" default="sync"'
-run = 'git add -A && git commit -am "{{usage.msg}}" && git pull && git push'

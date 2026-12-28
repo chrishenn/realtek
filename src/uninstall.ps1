@@ -1,6 +1,4 @@
 function uninstall {
-    foreach ($inf in (gci "$psscriptroot" -r -Filter "*inf")) {
-        pnputil /delete-driver $inf.fullname /uninstall
-    }
+    start-process -wait -NoNewWindow "$PSScriptRoot\uninstall.bat"
 }
 uninstall

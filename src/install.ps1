@@ -1,6 +1,4 @@
 function install {
-    foreach ($inf in (gci "$psscriptroot" -r -filter "*inf")) {
-        pnputil /add-driver $inf.fullname /install
-    }
+    start-process -wait -NoNewWindow "$PSScriptRoot\setup.exe" -a '/verysilent /suppressmsgboxes'
 }
 install
