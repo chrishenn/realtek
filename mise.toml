@@ -5,16 +5,6 @@ pinact = "latest"
 pkl = "latest"
 zizmor = "latest"
 
-[tasks.fix]
-alias = "f"
-description = "run project formatters declared in hk.pkl in 'fix' mode"
-run = "hk fix --all"
-
-[tasks.check]
-alias = "c"
-description = "run project linters declared in hk.pkl in 'check' mode"
-run = "hk check --all"
-
 [tasks.release]
 description = "force-tag and push a version release"
 alias = "rel"
